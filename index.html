@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivi & Pablo - Nuestra Aventura</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <section class="section sectionHero">
+    <div class="sectionHeroContent">
+        <p class="sectionHeroContentText sectionHeroContent1">¿Nos acompañan en esta nueva aventura?</p>
+        <h1 class="sectionHeroContentTitle sectionHeroContent2">Ivi y Pablo</h1> 
+        <p class="sectionHeroContentText sectionHeroContent3">
+          Sábado 25 de abril de 2026</p>
+<!--           <div class="sectionHeroContentText sectionHeroContent3">
+            <div class="detailsBlock date">
+                <span>Sábado 25 de abril</span>
+            </div>
+            <div class="detailsBlock time">
+                <span>17:00 hs.</span>
+            </div>
+            <div class="detailsBlock location">
+                <span class="d-block">Querencia Serrana</span>
+                <span>Tanti, Córdoba</span>
+            </div>
+        </div>      -->       
+    </div>
+  </section>
+  <section id="countdownSection" class="section py-5 px-3">
+    <div class="container text-center">
+      <h2 class="sectionTitle">Falta muy poquito...</h2>
+      <div id="countdown" class="d-flex justify-content-center gap-3 gap-md-4 flex-wrap">
+        <div class="countdownCard card text-center p-3">
+<!--           <div class="cardIcon mb-2">🗓️</div> -->
+          <span id="days" class="cardNumber">000</span>
+          <span class="cardText">Días</span>
+        </div>
+        <div class="countdownCard card text-center p-3">
+<!--           <div class="cardIcon mb-2">⏰</div> -->
+          <span id="hours" class="cardNumber">00</span>
+          <span class="cardText">Horas</span>
+        </div>
+        <div class="countdownCard card text-center p-3">
+<!--           <div class="cardIcon mb-2">⏰</div> -->
+          <span id="minutes" class="cardNumber">00</span>
+          <span class="cardText">Minutos</span>
+        </div>
+        <div class="countdownCard card text-center p-3">
+<!--           <div class="cardIcon mb-2">🤍</div> -->
+          <span id="seconds" class="cardNumber">00</span>
+          <span class="cardText">Segundos</span>
+        </div>  
+      </div>
+    </div>
+  </section>
+  <section id="eventSection" class="section py-5 px-3">
+    <div class="container text-center">
+      <h2 class="sectionTitle mb-5">El Evento !</h2>
+      <div class="row g-4 justify-content-center priceCardsRow"> 
+        <div class="col-12 col-md-4">
+          <div class="eventCard eventCard1 h-100 p-4">
+            <h3 class="eventCardTitle">Ceremonia y Fiesta</h3>
+            <p class="eventCardText">
+              <i class="bi bi-clock cardIcon"></i>
+              17:00 hs
+            </p>
+            <p class="eventCardText">
+              <i class="bi bi-bank cardIcon"></i>
+              Querencia Serrana
+            </p>
+            <p class="eventCardText">
+              <i class="bi bi-geo-alt cardIcon"></i>
+              Tanti, Córdoba
+            </p>            
+            <a href="https://maps.app.goo.gl/KgY9D48n88XirHsC7" target="_blank" class="btn btn-primary mt-auto">Ver Ubicación</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="eventCard eventCard2 h-100 p-4">
+            <h3 class="eventCardTitle">Vestimenta</h3>
+            <p class="eventCardText">Lindo, cómodo, formal</p>
+            <div class="eventCardIcon">
+              <i class="fa-solid fa-vest cardIcon"></i>
+              <i class="fa-solid fa-person-half-dress cardIcon"></i>
+              <i class="fa-solid fa-user-tie cardIcon"></i>
+            </div>            
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="eventCard eventCard3 h-100 p-4">
+            <h3 class="eventCardTitle">Clima</h3>
+            <p class="eventCardText">No se suspende por lluvia!</p>
+            <i class="bi bi-cloud-rain cardIcon"></i>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="formSection" class="formSection py-5 px-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-4">
+          <h4 class="sectionTitle">Tarjeta</h4>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="priceCard text-center p-4 h-100">
+            <i class="fa-solid fa-person fa-2x mb-2"></i>
+            <p class="priceText mb-0">Mayores <strong>$40.000</strong></p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="priceCard text-center p-4 h-100">
+            <i class="fa-solid fa-child fa-2x mb-2"></i>
+            <p class="priceText mb-0">Menores de 10 años <strong>$20.000</strong></p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="priceCard text-center p-4 h-100">
+            <i class="fa-solid fa-baby fa-2x mb-2"></i>
+            <p class="priceText mb-0">Menores de 4 años no pagan</p>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-5 justify-content-center">
+        <div class="col-12">
+          <div class="accountInfo p-4 rounded-3 bg-white border text-center">
+            <h5 class="accountTitle mb-3">Cuentas</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="account-row d-flex justify-content-center align-items-center">
+                <span class="account-label"><i class="fa-solid fa-money-bill-wave me-2"></i><strong>Ivi Santander</strong></span>
+                <div class="account-controls d-flex gap-2">
+                  <input id="alias1" type="text" class="form-control form-control-sm alias-input" value="i.e.valdez" readonly>
+                  <button class="btn btn-sm btn-outline-primary copy-btn" data-alias="i.e.valdez">Copiar</button>
+                </div>
+              </li>
+              <li class="account-row d-flex justify-content-center align-items-center">
+                <span class="account-label"><i class="fa-solid fa-wallet me-2"></i><strong>Pablo PersonalPay</strong></span>
+                <div class="account-controls d-flex gap-2">
+                  <input id="alias2" type="text" class="form-control form-control-sm alias-input" value="pgamboni.ppay" readonly>
+                  <button class="btn btn-sm btn-outline-primary copy-btn" data-alias="pgamboni.ppay">Copiar</button>
+                </div>
+              </li>
+            </ul>
+            <p class="accountNote mt-3 mb-0">No olvides avisarnos</p>
+          </div>
+        </div>
+      </div>
+      <div class="confirmaAsistenciaSection">
+        <div class="text-center mb-5">
+          <h2 class="sectionTitle">¡Confirma tu asistencia!</h2>
+          <p class="formSubtitle">Solo completa el formulario</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <form id="guestForm" class="guestForm">
+            <div class="mb-4">
+              <label for="firstName" class="form-label">Nombre</label>
+              <input type="text" class="form-control" id="firstName" name="firstName" required>
+            </div>
+            <div class="mb-4">
+              <label for="lastName" class="form-label">Apellido</label>
+              <input type="text" class="form-control" id="lastName" name="lastName" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Confirmar Asistencia</button>
+          </form>
+          <div id="confirmationMessage" class="confirmationMessage d-none">
+            <div class="confirmationContent">
+              <h3 class="confirmationTitle">¡Confirmación exitosa!</h3>
+              <p class="confirmationText">Gracias por confirmar tu asistencia</p>
+              <button type="button" class="btn btn-primary" id="newGuestBtn">Volver</button>
+            </div>
+          </div>
+        </div>
+      </div>      
+    </div>
+  </section>
+  <section id="contactSection" class="section contactSection py-5 px-3">
+    <div class="container text-center">
+      <h2 class="sectionTitle mb-4">Cualquier duda, consultanos!</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-5">
+          <div class="contactCard p-4 rounded-3 mx-auto">
+            <h3>Pablo</h3>
+            <a href="https://wa.me/543516644469" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> 351-6644469</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-5">
+          <div class="contactCard p-4 rounded-3 mx-auto">
+            <h3>Ivanna</h3>
+            <a href="https://wa.me/543515297224" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> 351-5297224</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

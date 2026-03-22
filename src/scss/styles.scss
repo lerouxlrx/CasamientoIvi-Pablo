@@ -1,0 +1,445 @@
+@use "variables" as *;
+@use "../../node_modules/bootstrap/scss/bootstrap" as *;
+@use "../../node_modules/bootstrap-icons/font/bootstrap-icons.css";
+@font-face {
+  font-family: 'Monterchi';
+  src: url('../fonts/MonterchiBook.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Amsterdam';
+  src: url('../fonts/AmsterdamTwo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    font-family: $font-primary;
+    color: $color-negro;
+}
+
+.sectionHero{
+    position: relative;
+    min-height: 100dvh;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    overflow: hidden;
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('/public/images/Fondo.jpeg'); 
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        opacity: 0.3;
+        z-index: 1;
+    }
+    &Content {
+        position: relative;
+        top: clamp(0rem, 2vw, 3rem);
+        z-index: 2;
+        text-align: center;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        &Text {
+            font-size: clamp(1.25rem, 3vw, 2rem);
+            margin: 2vh 0;
+        }
+        &Title {
+            font-family: $font-title;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            margin: 5vh 0;
+        }
+/*         &3 {            
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+            .detailsBlock {
+                text-align: center;
+                flex: 1;
+                padding: 0 1vw;
+                span {
+                    white-space: nowrap;
+                }            
+            }
+            .date, .time {
+                border-right: 1px solid #000; 
+            }            
+            .location {
+                line-height: 1.3;
+            }    
+        } */        
+    }
+}
+
+#countdownSection {
+    background-color: $color-tierra-muyclaro;
+    
+    .container {
+        .sectionTitle {
+            font-size: clamp(2rem, 6vw, 3rem);
+            font-weight: normal;
+            margin-bottom: 0.5rem;
+        }
+        #countdown {
+            .countdownCard {
+                background-color: $color-blanco;
+                border: 1px solid #ddd;
+                border-radius: 15px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+                min-width: 130px;
+                transition: transform 0.2s ease;
+                &:hover {
+                    transform: translateY(-5px);
+                }
+                .cardIcon {
+                    font-size: 1.5rem;
+                    color: $color-tierra-claro;
+                }
+                .cardNumber {
+                    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                    font-size: clamp(2rem, 8vw, 3.5rem);
+                    font-weight: bold;
+                    color: $color-negro;
+                    line-height: 1.1;
+                }
+                .cardText {
+                    font-size: 0.85rem;
+                    text-transform: uppercase;
+                    color: $color-gris-oscuro;
+                    letter-spacing: 1px;
+                }
+            }
+        }
+    }
+}
+
+#eventSection {
+    background-color: $color-gris-taupe;
+    .sectionTitle {
+        font-size: clamp(2rem, 6vw, 3rem);
+        font-weight: normal;
+        margin-bottom: 0.5rem;
+    }
+    .eventCard {
+        min-height: 300px;
+        border-radius: 20px;
+        border: 1px solid #eee;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: transform 0.3s ease;
+        background-color: $color-tierra-muyclaro;
+        &:hover {
+        transform: translateY(-10px);
+        }
+        &Title {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+        flex-shrink: 0;
+        }
+        &Text {
+        font-size: 1.3rem;
+        color: #555;
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        }
+        &2, &3 {
+            .cardIcon {
+                font-size: 3rem;
+                color: #555;
+            }
+        }
+        &Icon {
+            display: flex;
+            gap: 3rem;
+            justify-content: center;
+            margin-top: 0;
+            flex-shrink: 0;
+        }
+
+     }
+}
+
+.formSection {
+    background-color: $color-tierra-muyclaro;
+    
+    .sectionTitle {
+        font-size: clamp(2rem, 6vw, 3rem);
+        font-weight: normal;
+        margin-bottom: 0.5rem;
+    }
+    .formSubtitle {
+        font-size: 1.1rem;
+        color: $color-gris-oscuro;
+        p {
+            margin-block-end: 0 !important;
+        }
+    }
+    .guestForm {
+        background-color: $color-blanco;
+        padding: 2rem;
+        border-radius: 15px;
+        border: 1px solid #eee;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        
+        .form-label {
+            font-size: 1rem;
+            font-weight: 600;
+            color: $color-negro;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .form-control {
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            font-size: 1rem;
+            font-family: $font-primary;
+            transition: border-color 0.2s ease;
+            
+            &:focus {
+                border-color: $color-tierra-oscuro;
+                box-shadow: 0 0 0 0.2rem rgba($color-tierra-oscuro, 0.1);
+                outline: none;
+            }
+        }
+        
+        .btn {
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            transition: transform 0.2s ease;
+            
+            &:hover {
+                transform: translateY(-2px);
+            }
+        }
+    }
+    .confirmationMessage {
+        text-align: center;
+        animation: fadeIn 0.3s ease;
+        
+        &.d-none {
+            display: none !important;
+        }
+        
+        .confirmationContent {
+            background-color: $color-blanco;
+            padding: 2rem;
+            border-radius: 15px;
+            border: 2px solid $color-tierra-claro;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .confirmationTitle {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: $color-tierra-oscuro;
+            margin-bottom: 1rem;
+        }
+        
+        .confirmationText {
+            font-size: 1rem;
+            color: $color-gris-oscuro;
+            margin-bottom: 1.5rem;
+        }
+    }
+    .priceSectionTitle {
+        font-size: 2rem;
+        font-weight: 600;
+        color: $color-tierra-oscuro;
+    }
+
+    .confirmaAsistenciaSection {
+        background-color: #fdfaf5;
+        padding: 2rem 0 0 0;
+        border-radius: 10px;
+        .sectionTitle {
+            font-size: clamp(2rem, 6vw, 2.6rem);
+            font-weight: normal;
+            color: $color-tierra-oscuro;
+        }
+    }
+
+    .priceCardsRow {
+        width: 100%;
+        max-width: 940px;
+        margin: 0 auto;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+    .priceCardsRow > .col-12,
+    .priceCardsRow > .col-md-4 {
+        flex: 0 0 33%;
+        max-width: 33%;
+    }
+    .priceCard {
+        background-color: $color-blanco;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        min-height: 150px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .priceText {
+        font-size: 1.2rem;
+        color: $color-gris-oscuro;
+    }
+    .accountInfo {
+        text-align: center;
+        width: 100%;
+        max-width: 940px;
+        margin: 0 auto;
+    }
+    .accountInfo ul {
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+    }
+    .account-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        width: 100%;
+        max-width: 720px;
+    }
+    .account-label {
+        min-width: 130px;
+        max-width: 180px;
+        text-align: right;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .alias-input {
+        width: 180px;
+        max-width: 180px;
+        min-width: 150px;
+        text-align: center;
+    }
+    .copy-btn {
+        min-width: 90px;
+    }
+    .accountNote {
+        font-size: 1rem;
+        color: $color-tierra-oscuro;
+        margin-top: 1rem;
+        font-weight: 600;
+    }
+    @media (max-width: 767px) {
+        .priceRow {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding-bottom: 0.25rem;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .priceRow .col-12 {
+            flex: 0 0 65%;
+            max-width: 65%;
+        }
+
+        .priceRow .priceCard {
+            min-width: 220px;
+        }
+
+        /* mobile accounts layout */
+        .account-row {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 0;
+        }
+
+        .account-label {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 0.35rem;
+        }
+
+        .account-controls {
+            display: flex;
+            width: 100%;
+            max-width: 340px;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .alias-input {
+            width: auto;
+            min-width: 150px;
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        .copy-btn {
+            width: auto;
+            min-width: 90px;
+        }
+    }
+}
+
+.contactSection {
+    background-color: $color-gris-taupe;
+    .contactCard {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5rem;
+    }
+    .contactCard h3 {
+        margin-bottom: 0;
+        margin-right: 0;
+        font-size: 2rem;
+        color: $color-tierra-muyclaro;
+        display: inline;
+    }
+    .contactCard a {
+        color: $color-tierra-oscuro;
+        font-weight: 600;
+        text-decoration: none;
+        font-family: sans-serif;
+        display: inline;
+    }
+    .contactCard a:hover {
+        text-decoration: underline;
+    }    
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
